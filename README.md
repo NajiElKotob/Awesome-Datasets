@@ -363,8 +363,4 @@
 * [EU data protection rules](https://ec.europa.eu/info/priorities/justice-and-fundamental-rights/data-protection/2018-reform-eu-data-protection-rules/eu-data-protection-rules_en)
 * [California Consumer Privacy Act](https://en.wikipedia.org/wiki/California_Consumer_Privacy_Act) 
 * [GDPR](https://gdpr-info.eu/) - General Data Protection Regulation
-
-
-
-
-
+* [Real-World Scale Dataset (269 Metric Objects & 84 Equal-Area Countries)](https://github.com/soler-yang/real-world-scale-247) - CC0-1.0 open dataset of verified metric dimensions for animals, dinosaurs, landmarks, rockets, and planets (interactive 3D explorer at [playsizecomparison.com](https://playsizecomparison.com/)).
