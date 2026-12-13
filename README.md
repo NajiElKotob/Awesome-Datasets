@@ -2,6 +2,7 @@
 {Awesome Works in Progress}
 
 ## Datasets
+* [Real-World Scale Dataset (269 Metric Objects & 84 Equal-Area Countries)](https://github.com/soler-yang/real-world-scale-247) - CC0-1.0 open dataset of verified metric dimensions for animals, dinosaurs, landmarks, rockets, and planets (interactive 3D explorer at [playsizecomparison.com](https://playsizecomparison.com/)).
 * [The state of happiness in a COVID world](https://www.ipsos.com/en/global-happiness-study-2020) - Ipsos
 * [Ready PBIX Datasets](https://github.com/NajiElKotob/Awesome-Power-BI/tree/master/Datasets) :boom:
 * [SQL Server Database Samples](https://github.com/Microsoft/sql-server-samples)
