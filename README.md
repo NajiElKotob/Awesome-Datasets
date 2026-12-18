@@ -6,6 +6,7 @@
 * [Ready PBIX Datasets](https://github.com/NajiElKotob/Awesome-Power-BI/tree/master/Datasets) :boom:
 * [SQL Server Database Samples](https://github.com/Microsoft/sql-server-samples)
 * [Coffee and Code](https://www.kaggle.com/devready/coffee-and-code) - The case for Lebanon
+* [Japan Green Tea Production, Tencha & Exports (1926–2026)](https://github.com/carrabre/japanese-tea-production-data) - CC BY 4.0 open CSV/JSON dataset compiled from official MAFF and MOF Japan statistics, with Frictionless Data Package metadata and a 1-click Google Colab notebook.
 * [Quality of Government](https://www.kaggle.com/devready/quality-of-government) - QoG based on three factors; EoDB, EGDI and CPI
 * [OpenML](https://www.openml.org) - Find or add data to analyse
 * [An archive of datasets distributed with R](http://vincentarelbundock.github.io/Rdatasets/datasets.html) :100:
