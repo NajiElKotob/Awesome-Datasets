@@ -1,0 +1,13 @@
+﻿LenderID,LenderName,LenderType
+1,Horizon Bank,Bank
+2,Pearl Bank,Bank
+3,Summit Bank,Bank
+4,Crescent Bank,Bank
+5,Oasis Bank,Bank
+6,Meridian Bank,Bank
+7,Falcon Finance,Finance Company
+8,Dune Finance,Finance Company
+9,Palm Auto Finance,Finance Company
+10,Nova Digital Bank,Digital Bank
+11,PayFour,BNPL Provider
+12,FlexiPay,BNPL Provider

@@ -1,0 +1,6 @@
+﻿ProductID,ProductName,ProductCategory
+1,Personal Loan,Unsecured
+2,Auto Loan,Secured
+3,Mortgage,Secured
+4,Credit Card,Unsecured
+5,BNPL,Unsecured
