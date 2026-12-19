@@ -32,5 +32,3 @@ The data is fictional, but it behaves like a real market.
 - Digital channels are quicker but riskier.
 - One lender stands out for lenient approvals.
 - Young borrowers pay late often but rarely default.
-
-These patterns aren't labelled in the data, so learners find them through analysis, the way an analyst would in a real bank or credit bureau.
