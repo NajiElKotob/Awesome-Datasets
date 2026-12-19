@@ -47,6 +47,7 @@
 * [Open Spatial Data](https://help.redcross.org.lb/pages/data) - Lebanese Red Cross
 * [Cambridge Open Data](https://data.cambridgema.gov/)
 * [CSV Datasets](https://corgis-edu.github.io/corgis/csv/) 🌟 - corgis-edu.github.io | CORGIS: The Collection of Really Great, Interesting, Situated Datasets
+* [SaaS Facts](https://saasfacts.org/data/) - Quote-backed open dataset of SaaS vendor claims (pricing, security, SSO, MCP); CC BY 4.0; REST API and MCP.
 
 ### Hyperscalers
 #### Google
