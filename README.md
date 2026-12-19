@@ -298,6 +298,7 @@
 #### General
 * [Residential property prices](https://www.bis.org/statistics/pp_selected.htm) - bis.org
 * [Residential Property Prices for United Arab Emirates](https://fred.stlouisfed.org/series/QAEN628BIS) - fred.stlouisfed.org
+- [Tokyo Condo Explorer free sample](https://github.com/japandigitalworks/tokyo-condo-explorer) - 1,000 historical Tokyo condominium transaction records (2025) from Japan MLIT open data, with English documentation.
 
 #### Airbnb
 * [Inside Airbnb](http://insideairbnb.com/get-the-data/) - insideairbnb.com
