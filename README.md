@@ -47,6 +47,7 @@
 * [Open Spatial Data](https://help.redcross.org.lb/pages/data) - Lebanese Red Cross
 * [Cambridge Open Data](https://data.cambridgema.gov/)
 * [CSV Datasets](https://corgis-edu.github.io/corgis/csv/) 🌟 - corgis-edu.github.io | CORGIS: The Collection of Really Great, Interesting, Situated Datasets
+* [Spain Open Data (Datos Abiertos de España)](https://github.com/PabloTheBlink/datos-abiertos-espana) - Daily-updated CSV & JSON datasets from official Spanish public sources (public tenders, grants, BOE auctions, civil service exams, and fuel prices).
 
 ### Hyperscalers
 #### Google
