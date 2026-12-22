@@ -129,6 +129,7 @@
 ## Countries
 ### GCC
 * [GCC-Stat Data Portal](https://dp.marsa.gccstat.org/) - gccstat.org
+* [GCC Used-Car Prices](https://gcccardeals.com/en/open-data) - gcccardeals.com
 
 ### UAE
 * [Bayanat.ae - Official Portal of the UAE Government](https://bayanat.ae/) - bayanat.ae | Find government data shared under our commitment to enhance participation and transparency.
