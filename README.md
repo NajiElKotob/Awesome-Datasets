@@ -152,6 +152,7 @@
 * [ZATCA - Open Data Portal](https://zatca.gov.sa/en/PublicData/Pages/Datasets-in-Saudi-Open-Data-Portal.aspx) - zatca.gov.sa
 * [General Authority of Civil Aviation](https://gaca.gov.sa/en/Open-Data) ✈️ - gaca.gov.sa
 * [Ministry Of Industry And Mineral Resources](https://open.data.gov.sa/en/publishers/2601d6d6-ee7b-4a03-aaa9-7f2a2412f7e5) - open.data.gov.sa
+- [Saudi Arabia AI Statistics 2026](https://saudiwe.com/data/) - saudiwe.com | Open dataset of 19 official Saudi AI indicators (CC BY 4.0, CSV/JSON), DOI 10.5281/zenodo.25190857.
 
 ### Qatar
 * [Qatar Open Data](https://www.data.gov.qa) - data.gov.qa
