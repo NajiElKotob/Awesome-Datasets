@@ -170,6 +170,7 @@
 * [Tracking federal expenditures in real time (Hamilton Project)](https://www.hamiltonproject.org/data/tracking-federal-expenditures-in-real-time/)
 * [History of U.S. Recessions](https://www.self.inc/info/history-of-us-recessions/) - self.inc
 * [FRED - Federal Reserve Bank of ST. Louis](https://fred.stlouisfed.org/categories) - fred.stlouisfed.org
+* [TossMap](https://tossmap.com/data/) - tossmap.com | Verified US household drop-off data (source URL and last-checked date on every record). Free sample at https://tossmap.com/data/. Agents pay per call via x402 with no account: https://api.tossmap.com/llms.txt
 
 ### Lebanon
 * [Impact (Development)](https://development.impact.gov.lb/) - development.impact.gov.lb
