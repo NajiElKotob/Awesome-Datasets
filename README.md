@@ -155,6 +155,7 @@
 
 ### Qatar
 * [Qatar Open Data](https://www.data.gov.qa) - data.gov.qa
+* [Qatar Atlas](https://gis.psa.gov.qa/qataratlas/) - gis.psa.gov.qa
 
 ### EU
 * [EU Open Data Portal](https://data.europa.eu/)- data.europa.eu
