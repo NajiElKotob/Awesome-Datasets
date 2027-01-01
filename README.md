@@ -315,6 +315,7 @@
 ### Finance
 * [Yahoo Finance](https://finance.yahoo.com/lookup) - finance.yahoo.com
 * [WSJ Market Data](https://www.wsj.com/market-data) - wsj.com
+* [aikstockdata](https://aikstockdata.com) - Free Korean stock data: prior-day settled closes for KOSPI, KOSDAQ and KONEX (2,780 stocks), DART disclosures with filing times, JSON/CSV, OpenAPI and a remote MCP server. No API key or signup.
 
 ### Misc.
 * [Database of Arabic Given Names](http://www.kalmasoft.com/KLEX/dbgivnm.htm) - kalmasoft.com
